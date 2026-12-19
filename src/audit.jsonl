@@ -1,0 +1,2 @@
+{"trace_id": "dac7e259-ee16-4538-9f8d-1c9b9fce79d1", "timestamp": "2026-12-19T13:06:12.698997+00:00", "action": "refund", "allowed": true, "reason": "ok", "payload": {"amount": 500}}
+{"trace_id": "ac09d1db-189b-426f-808c-16417089b2dd", "timestamp": "2026-12-19T13:06:12.723514+00:00", "action": "refund", "allowed": false, "reason": "amount_exceeds_limit:2500>1000", "payload": {"amount": 2500}}

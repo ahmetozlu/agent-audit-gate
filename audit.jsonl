@@ -1,0 +1,4 @@
+{"trace_id": "e32fcc7e-6ebf-4457-bc44-764034772dd4", "timestamp": "2026-12-19T13:09:11.993281+00:00", "action": "refund", "allowed": true, "reason": "ok", "payload": {"amount": 500}}
+{"trace_id": "147366bf-8555-446c-a805-173f4278af22", "timestamp": "2026-12-19T13:09:11.993742+00:00", "action": "refund", "allowed": false, "reason": "amount_exceeds_limit:2500>1000", "payload": {"amount": 2500}}
+{"trace_id": "e053b19a-4b68-43e9-ac1c-acda3357dc90", "timestamp": "2026-12-19T13:18:14.707469+00:00", "action": "refund", "allowed": true, "reason": "ok", "payload": {"amount": 500}}
+{"trace_id": "01337bc9-56d2-4a08-a9bc-c6eb83a3f0e5", "timestamp": "2026-12-19T13:18:14.707850+00:00", "action": "refund", "allowed": false, "reason": "amount_exceeds_limit:2500>1000", "payload": {"amount": 2500}}
